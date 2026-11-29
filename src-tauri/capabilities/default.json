@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "AfyaScribe main window. The UI talks to the local Flask server over HTTP and does not use Tauri commands.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

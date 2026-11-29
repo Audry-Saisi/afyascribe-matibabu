@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1f6b47" />
+  <title>Matibabu</title>
+  <!-- Relative paths so the page works from the Flask server AND from VS Code Live Server -->
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="images/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="images/logo-192.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Login screen -->
+  <div id="login-screen" class="login-screen" hidden></div>
+
+  <!-- Main application -->
+  <div id="app" class="app" hidden>
+    <aside id="sidebar" class="sidebar">
+      <div class="brand">
+        <img src="images/logo.png" alt="AfyaScribe Matibabu logo" class="brand-logo" />
+        <div>
+          <div class="brand-name" id="brand-name">AfyaScribe</div>
+          <div class="brand-tagline" id="brand-tagline">Matibabu · AI Visit Notes</div>
+        </div>
+      </div>
+      <nav id="nav" class="nav"></nav>
+      <div class="sidebar-footer">
+        <div class="user-chip" id="user-chip"></div>
+        <button class="btn btn-ghost btn-sm" id="logout-btn">Log out</button>
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu">&#9776;</button>
+        <div class="title-block">
+          <h1 id="page-title" class="page-title">Dashboard</h1>
+          <div id="page-sub" class="page-sub"></div>
+        </div>
+        <div class="topbar-right">
+          <a href="#/history?status=unconfirmed" id="unconfirmed-pill" class="unconfirmed-pill" hidden></a>
+          <span id="net-pill" class="net-pill" title="Connection status">&#9679; ...</span>
+          <button id="help-btn" class="icon-btn help-btn" title="How to use this page (or press ?)" aria-label="Help">?</button>
+          <button id="bell-btn" class="icon-btn bell-btn" title="Notifications" aria-label="Notifications">&#128276;<span id="bell-count" class="bell-count" hidden></span></button>
+          <button id="voice-btn" class="icon-btn voice-btn" title="Voice commands (Matibabu, ...)" aria-label="Voice commands" hidden>&#127908;</button>
+          <span id="engine-pill" class="engine-pill"></span>
+        </div>
+        <div id="voice-panel" class="voice-panel" hidden></div>
+        <div id="bell-panel" class="voice-panel bell-panel" hidden></div>
+      </header>
+      <main id="view" class="view"></main>
+    </div>
+  </div>
+
+  <div id="toast-root" class="toast-root"></div>
+  <div id="modal-root"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

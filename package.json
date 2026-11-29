@@ -1,0 +1,14 @@
+{
+  "name": "afyascribe",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AfyaScribe desktop shell (Tauri). The web app itself needs no npm packages.",
+  "scripts": {
+    "tauri": "tauri",
+    "desktop": "tauri dev",
+    "build:desktop": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.1.0"
+  }
+}

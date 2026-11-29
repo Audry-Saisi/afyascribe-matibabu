@@ -1,0 +1,12 @@
+# AfyaScribe backend - install with:  pip install -r requirements.txt
+# Use Python 3.11 or 3.12 (faster-whisper does not yet support the very newest Python versions).
+
+flask==3.1.3
+python-dotenv>=1.0.1
+anthropic>=2.14.0          # Claude API (5-step pipeline, assistant, vision)
+faster-whisper>=1.2.1      # LOCAL offline Whisper speech-to-text
+faker>=40.0.0              # fake Kenyan demo patients
+pypdf>=5.0.0               # read PDF example notes / knowledge documents
+requests>=2.32.0           # MCP server connections
+cryptography>=43.0.0       # HTTPS certificate so phones can use the microphone
+qrcode>=8.0                # patient QR codes (generated locally as SVG)

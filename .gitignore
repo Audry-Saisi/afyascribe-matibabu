@@ -1,0 +1,34 @@
+# Secrets - never commit (API keys, passwords)
+.env
+**/.env
+*.pem
+*.key
+.secret_key
+
+# Local data: database (patients, notes), uploads, certificates, custom dictionary
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Tauri
+node_modules/
+src-tauri/target/
+src-tauri/gen/
+
+# Reference copy of the original ClinNote AI repo (it is credited in README.md,
+# LICENSE and THIRD_PARTY_NOTICES.md - do not commit someone else's repository)
+upstream-clinnote/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Editors / OS
+.DS_Store
+Thumbs.db
